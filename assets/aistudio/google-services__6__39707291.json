@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "851811215797",
+    "firebase_url": "https://nazimo-b7d36-default-rtdb.firebaseio.com",
+    "project_id": "nazimo-b7d36",
+    "storage_bucket": "nazimo-b7d36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:851811215797:android:57994913365e0f025351fc",
+        "android_client_info": {
+          "package_name": "com.nazimo.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "851811215797-sbrtqgik3p0nba5232tjupa9gecq6r6u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCiCgrBLW4iKrq9Vrln1pU4AVep_wzciI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "851811215797-sbrtqgik3p0nba5232tjupa9gecq6r6u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

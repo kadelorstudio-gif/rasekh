@@ -1,0 +1,13 @@
+{
+  "name": "راسخ — مراجعة وتصريف",
+  "short_name": "راسخ",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06070c",
+  "theme_color": "#06070c",
+  "icons": [
+    { "src": "/resources/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
