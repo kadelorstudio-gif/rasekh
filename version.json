@@ -2,5 +2,23 @@
   "versionCode": 12,
   "versionName": "1.10",
   "apkUrl": "https://github.com/kadelorstudio-gif/rasekh/releases/download/v1.10/rasekh-1.10.apk",
-  "notes": "تحسين الشكل + كروت النحو والمعاجم في حسابك"
+  "notes": "تحسين الشكل + كروت النحو والمعاجم في حسابك",
+  "strings": {
+    "updateReady": "فيه تحديث جاهز",
+    "updateNotesDefault": "تحديث صغير",
+    "updateButton": "حدّث",
+    "updateLater": "بعدين",
+    "updateBusy": "بيحمّل…",
+    "updatePermission": "اسمح لراسخ إنه يثبّت تطبيقات (من الإعدادات اللي هتفتح)، وبعدين دوس «حدّث» تاني.",
+    "updateStarted": "نزّل الملف وفتح مُثبّت أندرويد — دوس «تثبيت».",
+    "updateFailed": "التحميل ما كملش. جرّب تاني لما النت يرجع.",
+    "settingsUpdateTitle": "التحديث",
+    "settingsCurrent": "النسخة الحالية",
+    "settingsCheck": "تحقق من التحديث",
+    "settingsChecking": "بيتحقق…",
+    "settingsUpToDate": "إنت على آخر نسخة",
+    "settingsFound": "فيه تحديث جاهز",
+    "settingsCantCheck": "مش قادر أتحقق دلوقتي. جرّب لما النت يرجع.",
+    "settingsInstallNow": "نزّل وثبّت"
+  }
 }
